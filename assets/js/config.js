@@ -1,0 +1,2 @@
+export const config = Object.freeze({apiBase:'https://vehiculoo-iot.duckdns.org',wsUrl:'wss://vehiculoo-iot.duckdns.org/ws/control/1',vehicleId:1,realEnabled:false,paths:Object.freeze({health:'/health',login:'/api/auth/login',me:'/api/me',catalog:'/api/vehiculos/1/comandos',state:'/api/vehiculos/1/estado',history:'/api/vehiculos/1/historial',mode:'/api/control/modo'})});
+// WSS candidato: autenticación, eventos y persistencia pendientes de verificar.
